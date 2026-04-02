@@ -1,0 +1,17 @@
+package com.finance.dto;
+
+import lombok.*;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class LoginResponse {
+
+    private String token;
+    private String username;
+    private String email;
+    private Long userId;
+    private java.util.List<String> roles;
+    private Long expiresIn;
+}
